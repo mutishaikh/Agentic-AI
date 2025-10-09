@@ -1,0 +1,381 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "gender": "male",
+        "birthDate": "1955-02-18"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-1-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1-84114008",
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-2",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-2",
+        "gender": "male",
+        "birthDate": "1954-08-14"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-2-84114007",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-2-84114007",
+        "subject": {
+          "reference": "Patient/patient-2"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114007",
+              "display": "Diabetes mellitus type 2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-2-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-2-84114008",
+        "subject": {
+          "reference": "Patient/patient-2"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-3",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-3",
+        "gender": "female",
+        "birthDate": "1965-09-17"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-3-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-3-84114008",
+        "subject": {
+          "reference": "Patient/patient-3"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-4",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-4",
+        "gender": "male",
+        "birthDate": "1966-06-13"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-4-84114007",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-4-84114007",
+        "subject": {
+          "reference": "Patient/patient-4"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114007",
+              "display": "Diabetes mellitus type 2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-4-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-4-84114008",
+        "subject": {
+          "reference": "Patient/patient-4"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-5",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-5",
+        "gender": "male",
+        "birthDate": "1969-01-19"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-5-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-5-84114008",
+        "subject": {
+          "reference": "Patient/patient-5"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-6",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-6",
+        "gender": "male",
+        "birthDate": "1961-04-14"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-6-84114007",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-6-84114007",
+        "subject": {
+          "reference": "Patient/patient-6"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114007",
+              "display": "Diabetes mellitus type 2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-6-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-6-84114008",
+        "subject": {
+          "reference": "Patient/patient-6"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-7",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-7",
+        "gender": "male",
+        "birthDate": "1970-01-21"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-7-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-7-84114008",
+        "subject": {
+          "reference": "Patient/patient-7"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-8",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-8",
+        "gender": "female",
+        "birthDate": "1974-08-10"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-8-84114007",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-8-84114007",
+        "subject": {
+          "reference": "Patient/patient-8"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114007",
+              "display": "Diabetes mellitus type 2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-8-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-8-84114008",
+        "subject": {
+          "reference": "Patient/patient-8"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-9",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-9",
+        "gender": "female",
+        "birthDate": "1971-02-11"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-9-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-9-84114008",
+        "subject": {
+          "reference": "Patient/patient-9"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:patient-10",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-10",
+        "gender": "male",
+        "birthDate": "1944-06-13"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-10-84114007",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-10-84114007",
+        "subject": {
+          "reference": "Patient/patient-10"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114007",
+              "display": "Diabetes mellitus type 2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-10-84114008",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-10-84114008",
+        "subject": {
+          "reference": "Patient/patient-10"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84114008",
+              "display": "Heart failure"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
