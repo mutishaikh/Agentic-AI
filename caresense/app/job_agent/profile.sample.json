@@ -1,0 +1,29 @@
+{
+  "full_name": "Ada Lovelace",
+  "email": "ada@example.com",
+  "research_summary": "AI for biomedicine, trustworthy ML, and multimodal clinical modeling",
+  "skills": [
+    "Python",
+    "PyTorch",
+    "Machine Learning",
+    "NLP",
+    "Medical Imaging",
+    "Scientific Writing"
+  ],
+  "publications": [
+    "Doe et al. (2025) Robust Clinical Foundation Models",
+    "Doe et al. (2024) Causal Inference for Clinical Prediction"
+  ],
+  "achievements": [
+    "Published 12 peer-reviewed papers in top AI/medical venues",
+    "Led 2 multi-institution clinical AI projects"
+  ],
+  "preferred_keywords": [
+    "postdoctoral",
+    "biomedical",
+    "machine learning",
+    "nlp",
+    "computer vision"
+  ],
+  "base_cv_path": "app/job_agent/base_cv.md"
+}
